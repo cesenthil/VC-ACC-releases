@@ -1,11 +1,11 @@
 {
-  "version": "0.1.228",
-  "notes": "Update to v0.1.228",
+  "version": "0.1.229",
+  "notes": "Update to v0.1.229",
   "electronMajor": 44,
   "asar": {
-    "url": "https://github.com/cesenthil/VC-ACC-releases/releases/download/v0.1.228/app.asar",
-    "sha256": "c4069860141c3460140a4651150bb4424b076545cbad82e04829c8f1ec68d788",
-    "bytes": 84317941
+    "url": "https://github.com/cesenthil/VC-ACC-releases/releases/download/v0.1.229/app.asar",
+    "sha256": "2df3d3024c837c0299fe32bc8c1af54e86f59f805cbef6460a2bf57230017e77",
+    "bytes": 84339777
   },
   "fullBuildUrl": "https://github.com/cesenthil/VC-ACC-releases/releases/download/full/VC-and-Co.zip"
 }
